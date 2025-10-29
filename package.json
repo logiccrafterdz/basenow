@@ -1,0 +1,33 @@
+{
+  "name": "basenow",
+  "private": false,
+  "version": "1.0.0",
+  "description": "A modern news aggregation platform built with React and TypeScript",
+  "type": "module",
+  "keywords": ["news", "aggregator", "react", "typescript", "rss", "vite"],
+  "author": "BaseNow Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/basenow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/basenow/issues"
+  },
+  "homepage": "https://github.com/username/basenow#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
